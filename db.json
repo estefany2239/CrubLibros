@@ -1,0 +1,94 @@
+{
+  "books": [
+    {
+      "id": 1,
+      "name": "Cómo ganar amigos e influir sobre las personas",
+      "author": "Dale Carnegie",
+      "year": 1936
+    },
+    {
+      "id": 2,
+      "name": "El hombre en busca de sentido",
+      "author": "Viktor Frankl",
+      "year": 1946
+    },
+    {
+      "id": 3,
+      "name": "1984",
+      "author": "George Orwell",
+      "year": 1949
+    },
+    {
+      "id": 4,
+      "name": "Cien años de soledad",
+      "author": "Gabriel García Márquez",
+      "year": 1967
+    },
+    {
+      "id": 5,
+      "name": "Los 7 hábitos de la gente altamente efectiva",
+      "author": "Stephen Covey",
+      "year": 1989
+    },
+    {
+      "id": 6,
+      "name": "Padre Rico, Padre Pobre",
+      "author": "Robert Kiyosaki",
+      "year": 1997
+    },
+    {
+      "id": 7,
+      "name": "El poder del ahora",
+      "author": "Eckhart Tolle",
+      "year": 1997
+    },
+    {
+      "id": 8,
+      "name": "El monje que vendió su Ferrari",
+      "author": "Robin Sharma",
+      "year": 1999
+    },
+    {
+      "id": 9,
+      "name": "La magia del orden",
+      "author": "Marie Kondo",
+      "year": 2010
+    },
+    {
+      "id": 10,
+      "name": "El sutil arte de que casi todo te importe un carajo",
+      "author": "Mark Manson",
+      "year": 2016
+    },
+    {
+      "id": 11,
+      "name": "Hábitos Atómicos",
+      "author": "James Clear",
+      "year": 2018
+    },
+    {
+      "id": 13,
+      "name": "Hablan los gurús",
+      "author": "Varios",
+      "year": 2020
+    },
+    {
+      "id": 14,
+      "name": "Hablan los gurús",
+      "author": "Varios",
+      "year": 2020
+    },
+    {
+      "id": 15,
+      "title": "Hablan los gurús",
+      "author": "Varios",
+      "year": 2020
+    },
+    {
+      "id": 15,
+      "title": "Hablan los gurús",
+      "author": "Varios",
+      "year": 2020
+    }
+  ]
+}
